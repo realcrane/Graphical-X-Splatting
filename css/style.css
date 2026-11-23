@@ -160,7 +160,8 @@ a {
   font-size: clamp(1.25rem, 3vw, 1.7rem);
   font-weight: 600;
   line-height: 1.28;
-  max-width: 30ch;
+  max-width: 48ch;
+  text-wrap: balance;
   margin: 0.4rem auto 1.3rem;
 }
 
