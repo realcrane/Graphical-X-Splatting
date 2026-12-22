@@ -692,7 +692,7 @@ renderCUDA(
 			// out_likelihoods accumulates probability_density * T (occlusion-aware soft
 				// visibility); T is constant w.r.t. this component's own params, so the
 				// gradient through out_likelihoods picks up the same T factor.
-				float dL_dlikelihood = T * dG * dL_dout_likelihoods[global_id];
+				float dL_dlikelihood = T * dL_dout_likelihoods[global_id];
 
 			// Helpful reusable temporary variables
 			const float dL_dG = con_o.w * dL_dalpha; // * dL_dlikelihood;
